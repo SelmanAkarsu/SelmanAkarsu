@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Selman 👋
 
-<!--
-**SelmanAkarsu/SelmanAkarsu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a software developer focusing on Unity, Flutter and backend systems.  
+Currently working on mobile and PC projects, including my 3D Unity maze game **DarkMazeGame**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm Working On  
+- **DarkMazeGame** – 3D maze project built with Unity  
+- **Digital Queue & Appointment System** – Flutter + Firebase  
+- **Mobile utilities & small tools** (personal projects)
+
+---
+
+## 🛠️ Technologies & Tools  
+- Unity / C#  
+- Flutter / Dart  
+- Firebase (Auth, Firestore, Storage)  
+- Git, GitHub  
+- VS Code & Android Studio  
+
+---
+
+## 🎯 Interests  
+- Game development  
+- Mobile app development  
+- Cloud-based systems  
+- UI/UX and clean app design  
+
+---
+
+## 📫 Contact  
+- LinkedIn: https://www.linkedin.com/in/selman-akarsu-a89917332  
+- EXXE Tech: https://www.exxetech.com/  
+
+---
+
+Thanks for visiting my profile!
